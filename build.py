@@ -77,10 +77,11 @@ def render(lang, page, title, description, body):
 """
 
 
-# Pair of "Biseau" brows, furrowed: solid shapes with a fine tip, inner ends lower.
-BROWS = """        <svg class="brows" viewBox="0 0 140 44" role="img" aria-label="{alt}">
-          <path d="M4 10 C28 1 50 11 66 36 C48 25 26 21 4 27 Z"/>
-          <path d="M136 10 C112 1 90 11 74 36 C92 25 114 21 136 27 Z"/>
+# Pair of "Biseau" brows as in the app icon: near-straight bevels, thin and high outside,
+# thickening toward the centre and ending in a slanted cut (inner tips low, facing each other).
+BROWS = """        <svg class="brows" viewBox="36 108 184 44" role="img" aria-label="{alt}">
+          <path d="M39 114 Q85 118 118 129 L109 149 Q80 130 39 121 Z"/>
+          <path d="M217 114 Q171 118 138 129 L147 149 Q176 130 217 121 Z"/>
         </svg>"""
 
 
