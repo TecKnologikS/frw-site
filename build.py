@@ -1,11 +1,11 @@
-"""Generates the static pages of furrow.tecknologiks.com (EN at the root, FR in fr/)."""
+"""Generates the static pages of frw.tecknologiks.com (EN at the root, FR in fr/)."""
 import pathlib, sys
 
 OUT = pathlib.Path(sys.argv[1])
 STORE = None  # App Store URL: set it at release time (replaces the "coming soon" label)
 MAIL = "support@tecknologiks.com"
 UPDATED = {"en": "December 18, 2026", "fr": "18 décembre 2026"}
-SITE = "https://furrow.tecknologiks.com/"
+SITE = "https://frw.tecknologiks.com/"
 
 PAGES = {
     "en": {"home": "index.html", "privacy": "privacy.html", "support": "support.html", "legal": "legal.html"},
